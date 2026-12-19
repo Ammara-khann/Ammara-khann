@@ -47,4 +47,4 @@ Software Engineering · Web Development · Artificial Intelligence · DevOps · 
 
 **Email:** ammarapathan21@gmail.com
 
-⭐ Always learning, building, and exploring new technologies!
+Always learning, building, and exploring new technologies!
